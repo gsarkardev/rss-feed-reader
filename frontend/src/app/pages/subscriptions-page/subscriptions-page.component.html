@@ -1,0 +1,23 @@
+<div class="container mt-4">
+  <h1 class="mb-4">RSS Feed Reader</h1>
+
+  <div class="input-group mb-3">
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Enter feed URL"
+      [(ngModel)]="newUrl"
+      (keyup.enter)="addSubscription()">
+    <button
+      class="btn btn-primary"
+      (click)="addSubscription()"
+      [disabled]="!newUrl.trim()">
+      Add
+    </button>
+  </div>
+
+  <app-subscription-list
+    [subscriptions]="subscriptions"
+    [loading]="loading">
+  </app-subscription-list>
+</div>

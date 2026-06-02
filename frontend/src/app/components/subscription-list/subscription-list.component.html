@@ -1,0 +1,11 @@
+<div *ngIf="loading" class="text-muted">Loading...</div>
+
+<div *ngIf="!loading && subscriptions.length === 0" class="text-muted">
+  No subscriptions yet. Add a feed URL above.
+</div>
+
+<ul *ngIf="!loading && subscriptions.length > 0" class="list-group">
+  <li *ngFor="let sub of subscriptions" class="list-group-item">
+    {{ sub.url }}
+  </li>
+</ul>
