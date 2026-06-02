@@ -23,3 +23,9 @@ specify init --here
 ```bash
 /speckit.plan --files StakeholderDocuments/ProjectGoals.md StakeholderDocuments/TechStack.md
 ```
+
+## Tasks
+
+```bash
+/speckit.tasks
+```
