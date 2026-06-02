@@ -29,3 +29,9 @@ specify init --here
 ```bash
 /speckit.tasks
 ```
+
+## Implement
+
+```bash
+/speckit.implement Implement the MVP First strategy
+```

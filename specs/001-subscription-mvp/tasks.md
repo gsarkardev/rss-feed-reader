@@ -29,12 +29,12 @@ description: "Task list for MVP Subscription Management"
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Create project directory structure per plan.md (backend/, frontend/, and package scaffolds)
-- [ ] T002 [P] Initialize Spring Boot Maven project with Spring Web dependency in `backend/pom.xml`
-- [ ] T003 [P] Initialize Angular project with routing and Bootstrap in `frontend/`
-- [ ] T004 [P] Configure backend port in `backend/src/main/resources/application.properties` (server.port=8080)
-- [ ] T005 [P] Create Angular environment file at `frontend/src/environments/environment.ts` with apiBaseUrl
-- [ ] T006 Configure CORS in `backend/src/main/java/com/example/rssreader/config/CorsConfig.java`
+- [x] T001 Create project directory structure per plan.md (backend/, frontend/, and package scaffolds)
+- [x] T002 [P] Initialize Spring Boot Maven project with Spring Web dependency in `backend/pom.xml`
+- [x] T003 [P] Initialize Angular project with routing and Bootstrap in `frontend/`
+- [x] T004 [P] Configure backend port in `backend/src/main/resources/application.properties` (server.port=8080)
+- [x] T005 [P] Create Angular environment file at `frontend/src/environments/environment.ts` with apiBaseUrl
+- [x] T006 Configure CORS in `backend/src/main/java/com/example/rssreader/config/CorsConfig.java`
 
 ---
 
@@ -44,9 +44,9 @@ description: "Task list for MVP Subscription Management"
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T007 [P] Create Subscription entity in `backend/src/main/java/com/example/rssreader/model/Subscription.java`
-- [ ] T008 [P] Create Subscription model interface in `frontend/src/app/models/subscription.model.ts`
-- [ ] T009 Create InMemorySubscriptionRepository in `backend/src/main/java/com/example/rssreader/repository/InMemorySubscriptionRepository.java`
+- [x] T007 [P] Create Subscription entity in `backend/src/main/java/com/example/rssreader/model/Subscription.java`
+- [x] T008 [P] Create Subscription model interface in `frontend/src/app/models/subscription.model.ts`
+- [x] T009 Create InMemorySubscriptionRepository in `backend/src/main/java/com/example/rssreader/repository/InMemorySubscriptionRepository.java`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -62,17 +62,17 @@ description: "Task list for MVP Subscription Management"
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T010 [P] [US1] Unit test for SubscriptionService.addSubscription in `backend/src/test/java/com/example/rssreader/service/SubscriptionServiceTest.java`
-- [ ] T011 [P] [US1] Unit test for SubscriptionService.getAllSubscriptions in `backend/src/test/java/com/example/rssreader/service/SubscriptionServiceTest.java`
-- [ ] T012 [US1] Integration test for POST `/api/subscriptions` and GET `/api/subscriptions` in `backend/src/test/java/com/example/rssreader/controller/SubscriptionControllerTest.java`
+- [x] T010 [P] [US1] Unit test for SubscriptionService.addSubscription in `backend/src/test/java/com/example/rssreader/service/SubscriptionServiceTest.java`
+- [x] T011 [P] [US1] Unit test for SubscriptionService.getAllSubscriptions in `backend/src/test/java/com/example/rssreader/service/SubscriptionServiceTest.java`
+- [x] T012 [US1] Integration test for POST `/api/subscriptions` and GET `/api/subscriptions` in `backend/src/test/java/com/example/rssreader/controller/SubscriptionControllerTest.java`
 
 ### Implementation for User Story 1
 
-- [ ] T013 [US1] Implement SubscriptionService (addSubscription, getAllSubscriptions) in `backend/src/main/java/com/example/rssreader/service/SubscriptionService.java`
-- [ ] T014 [US1] Implement SubscriptionController (POST + GET endpoints) in `backend/src/main/java/com/example/rssreader/controller/SubscriptionController.java`
-- [ ] T015 [P] [US1] Create SubscriptionService in `frontend/src/app/services/subscription.service.ts`
-- [ ] T016 [US1] Build subscription management page with URL input and list display in `frontend/src/app/pages/subscriptions-page/`
-- [ ] T017 [US1] Wire frontend subscription service to backend API and verify end-to-end flow
+- [x] T013 [US1] Implement SubscriptionService (addSubscription, getAllSubscriptions) in `backend/src/main/java/com/example/rssreader/service/SubscriptionService.java`
+- [x] T014 [US1] Implement SubscriptionController (POST + GET endpoints) in `backend/src/main/java/com/example/rssreader/controller/SubscriptionController.java`
+- [x] T015 [P] [US1] Create SubscriptionService in `frontend/src/app/services/subscription.service.ts`
+- [x] T016 [US1] Build subscription management page with URL input and list display in `frontend/src/app/pages/subscriptions-page/`
+- [x] T017 [US1] Wire frontend subscription service to backend API and verify end-to-end flow
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
