@@ -35,3 +35,11 @@ specify init --here
 ```bash
 /speckit.implement Implement the MVP First strategy
 ```
+
+```bash
+/speckit.implement Phase 4: User Story 2 - View Subscription List
+```
+
+```bash
+/speckit.implement Implement tasks in phase 5.
+```

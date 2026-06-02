@@ -105,9 +105,9 @@ description: "Task list for MVP Subscription Management"
 
 **Purpose**: Improvements that affect multiple user stories
 
-- [ ] T023 [P] Add input validation — reject empty/blank URL with 400 response in SubscriptionController
+- [x] T023 [P] Add input validation — reject empty/blank URL with 400 response in SubscriptionController
 - [x] T024 [P] Run full backend test suite (`mvn test`) and frontend build (`ng build --configuration=production`)
-- [ ] T025 Run quickstart.md validation by verifying end-to-end setup steps
+- [x] T025 Run quickstart.md validation by verifying end-to-end setup steps
 
 ---
 

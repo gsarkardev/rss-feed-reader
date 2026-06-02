@@ -33,6 +33,17 @@ class SubscriptionControllerTest {
     private SubscriptionService subscriptionService;
 
     @Test
+    void addSubscription_shouldReturn400WhenUrlIsEmpty() throws Exception {
+        when(subscriptionService.addSubscription("")).thenThrow(new IllegalArgumentException("url must not be empty"));
+
+        mockMvc.perform(post("/api/subscriptions")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"url\":\"\"}"))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.error").value("url must not be empty"));
+    }
+
+    @Test
     void addSubscription_shouldReturn201AndSubscription() throws Exception {
         Subscription expected = new Subscription("https://example.com/feed");
         when(subscriptionService.addSubscription("https://example.com/feed")).thenReturn(expected);
