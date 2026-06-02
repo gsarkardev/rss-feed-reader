@@ -88,14 +88,14 @@ description: "Task list for MVP Subscription Management"
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T018 [P] [US2] Unit test for empty state behavior in `frontend/src/app/components/subscription-list/subscription-list.component.spec.ts`
+- [x] T018 [P] [US2] Unit test for empty state behavior in `frontend/src/app/components/subscription-list/subscription-list.component.spec.ts`
 
 ### Implementation for User Story 2
 
-- [ ] T019 [P] [US2] Create SubscriptionListComponent in `frontend/src/app/components/subscription-list/`
-- [ ] T020 [US2] Add empty state message ("No subscriptions yet") to subscription list UI
-- [ ] T021 [US2] Add loading indicator during API calls in subscription list component
-- [ ] T022 [US2] Wire frontend list component to fetch subscriptions on page load via SubscriptionService
+- [x] T019 [P] [US2] Create SubscriptionListComponent in `frontend/src/app/components/subscription-list/`
+- [x] T020 [US2] Add empty state message ("No subscriptions yet") to subscription list UI
+- [x] T021 [US2] Add loading indicator during API calls in subscription list component
+- [x] T022 [US2] Wire frontend list component to fetch subscriptions on page load via SubscriptionService
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -106,7 +106,7 @@ description: "Task list for MVP Subscription Management"
 **Purpose**: Improvements that affect multiple user stories
 
 - [ ] T023 [P] Add input validation — reject empty/blank URL with 400 response in SubscriptionController
-- [ ] T024 [P] Run full backend test suite (`mvn test`) and frontend build (`ng build --prod`)
+- [x] T024 [P] Run full backend test suite (`mvn test`) and frontend build (`ng build --configuration=production`)
 - [ ] T025 Run quickstart.md validation by verifying end-to-end setup steps
 
 ---
