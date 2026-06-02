@@ -1,50 +1,88 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report
+Version change: (none) → 1.0.0 (initial establishment)
+Modified principles: N/A (all new)
+Added sections: Core Principles (5 principles), Security & Quality Standards, Development Workflow, Governance
+Removed sections: N/A
+Templates requiring updates:
+  - .specify/templates/plan-template.md ✅ no changes needed
+  - .specify/templates/spec-template.md ✅ no changes needed
+  - .specify/templates/tasks-template.md ✅ no changes needed
+  - .specify/templates/checklist-template.md ✅ no changes needed
+Follow-up TODOs: None
+-->
+
+# RSS Feed Reader Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. MVP-First Delivery
+Every feature MUST be developed in the smallest viable increment; defer
+non-essential capabilities to Extended-MVP or post-MVP phases; each increment
+MUST be independently testable and demonstrable; prioritize rapid delivery of
+working software over completeness or polish.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clear API Contracts
+Backend-frontend API contracts MUST be designed and documented before
+implementation begins; REST endpoints MUST follow consistent naming and response
+conventions; API changes MUST be backward-compatible or explicitly versioned;
+the contract serves as the single source of truth for integration.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Test-First (NON-NEGOTIABLE)
+Tests MUST be written and approved before implementation code; tests MUST
+demonstrably fail before implementation begins; Red-Green-Refactor cycle MUST be
+strictly followed; TDD applies to both backend (JUnit 5/Mockito) and frontend
+(Angular testing utilities).
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Separation of Concerns
+Backend (Spring Boot) MUST handle APIs, business logic, and data operations;
+Frontend (Angular) MUST handle UI rendering and user interaction; cross-cutting
+concerns MUST NOT leak across architectural layers; each component, service, and
+module MUST have a single clear responsibility.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Simplicity & Maintainability
+Start simple following YAGNI (You Ain't Gonna Need It); code MUST be
+self-documenting with clear, intention-revealing names; complexity MUST be
+explicitly justified and documented; no dead code, commented-out code, or unused
+dependencies MAY be committed.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Security & Quality Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- Input validation MUST be enforced on all API endpoints
+- CORS configuration MUST restrict origins to known frontend URLs
+- Secrets and credentials MUST NOT be committed to version control
+- All dependencies MUST be scanned for known vulnerabilities
+- Code formatting MUST be consistent (checkstyle/Spotless for Java, Prettier
+  for Angular)
+- Lint violations MUST be resolved before merge
+- Every public method MUST have a meaningful name; comments MUST explain WHY,
+  not WHAT
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- MVP-first delivery order: subscription management → feed fetching → advanced
+  features
+- Backend endpoints MUST have JUnit 5 unit tests; integration tests MUST cover
+  API contracts
+- Frontend components MUST have Angular unit tests covering key interactions
+- All code MUST pass lint and type checks before merging
+- Feature branches MUST follow the `###-feature-name` convention
+- Pull requests MUST be reviewed for constitution compliance before merging
+- In-memory storage is acceptable for MVP; persistence MUST use Spring Data JPA
+  when added
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other project practices and informal
+conventions. Amendments require documentation of rationale, approval, and a
+constitution version bump. Versioning follows Semantic Versioning:
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+- **MAJOR**: Backward-incompatible governance changes or principle
+  removals/redefinitions
+- **MINOR**: New principle or section added, or materially expanded guidance
+- **PATCH**: Clarifications, wording refinements, typo fixes
+
+All pull requests and code reviews MUST verify compliance with these principles.
+Any scope or complexity that violates a principle MUST be explicitly justified
+in the implementation plan's Complexity Tracking section.
+
+**Version**: 1.0.0 | **Ratified**: 2026-06-02 | **Last Amended**: 2026-06-02
