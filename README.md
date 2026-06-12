@@ -43,3 +43,19 @@ specify init --here
 ```bash
 /speckit.implement Implement tasks in phase 5.
 ```
+
+---
+
+# Sequential workflow example
+
+GitHub Spec Kit supports iterative development through command chaining. After generating initial specifications, you can refine them progressively:
+
+1. Generate initial spec: `/speckit.specify`.
+2. Identify gaps: `/speckit.clarify`.
+3. Update spec based on answers.
+4. Create implementation plan: `/speckit.plan`.
+5. Verify consistency: `/speckit.analyze`.
+6. Generate tasks: `/speckit.tasks`.
+7. Implement incrementally: `/speckit.implement`.
+
+At any point, if requirements change, you can return to earlier phases, update artifacts, and regenerate downstream artifacts. If a stakeholder changes their mind about file size limits after you generate tasks, you update `spec.md`, regenerate `plan.md` to reflect architectural implications, regenerate `tasks.md` with updated validation steps, then update implementation code.
